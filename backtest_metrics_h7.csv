@@ -1,0 +1,5 @@
+,MAE,RMSE,MAPE_%,MAE_reduction_vs_seasonal_naive_%
+Persistence (t-h),50.974,93.092,3.788,
+Seasonal naive (t-7),50.974,93.092,3.788,
+LightGBM + weather,32.568,50.814,2.424,36.108
+LightGBM calendar+lags only (no weather),35.137,53.159,2.599,31.068
